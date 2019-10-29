@@ -17,3 +17,10 @@ verifying the change directly in Emacs using Emacs and you can see the
 change has also been synchronized to my local machine.
 
 [[videos/demo-webdav.gif][videos/demo-webdav.gif]]
+
+*** Missing CORS headers
+
+If your back-end doesn't have the necessary CORS headers set (more
+info in the [[https://github.com/200ok-ch/organice/blob/master/README.org][README]], this is what the error will look like:
+
+[[videos/demo-webdav-failing-cors.gif][videos/demo-webdav-failing-cors.gif]]
