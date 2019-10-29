@@ -1,3 +1,19 @@
-Welcome to the organice wiki!
+* Welcome to the organice wiki!
+
+The organice [[https://github.com/200ok-ch/organice/blob/master/README.org][README]] is the central place for most of the
+documentation. The wiki is for additional information like screencasts.
+
+** WebDAV
+
+*** Demo
+
+Here's a demo of how organice works when logging in to a WebDAV
+server.
+
+On the left, you see a branded version of OwnCloud, on the right you
+see organice. After logging in and making a minute change, you can see
+that the =last edited= timestamp in OwnCloud changes. Also, we're
+verifying the change directly in Emacs using Emacs and you can see the
+change has also been synchronized to my local machine.
 
 [[videos/demo-webdav.gif][videos/demo-webdav.gif]]
