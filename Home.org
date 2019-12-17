@@ -169,3 +169,11 @@ summary for how to share things from Nextcloud using WebDAV:
   + Username :: the token, e.g. ~ed65Fxw9Bz3MTn3~
   + Password :: if you've set a password for the shared folder, here's where you
                 input it
+
+** Bookmarklets Demo
+
+*** iOS
+
+This is what using a bookmarklet to capture a website looks like in iOS:
+
+[[videosdemo-bookmarklet-iOS.gif][videos/demo-webdav.gif]]
