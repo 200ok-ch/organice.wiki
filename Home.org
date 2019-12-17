@@ -176,4 +176,4 @@ summary for how to share things from Nextcloud using WebDAV:
 
 This is what using a bookmarklet to capture a website looks like in iOS:
 
-[[videosdemo-bookmarklet-iOS.gif][videos/demo-webdav.gif]]
+[[videos/demo-bookmarklet-iOS.gif]]
