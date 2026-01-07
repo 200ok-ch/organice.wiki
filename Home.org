@@ -3,4 +3,5 @@
 The canonical place for all documentation on organice is here: [[https://organice.200ok.ch/documentation.html]]
 
 <img width="2453" height="279" alt="org_habits_emacs" src="https://github.com/user-attachments/assets/fcf06a7f-58eb-49ee-8bb4-a1dd63b8165f" />
+
 <img width="2191" height="1421" alt="org_habits_organice" src="https://github.com/user-attachments/assets/268c68a9-e338-44fe-a6b2-60571c7b4753" />
